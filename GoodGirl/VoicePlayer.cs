@@ -25,7 +25,7 @@ public sealed class VoicePlayer : IDisposable
         {
             var newAudioFile = new AudioFileReader(filePath);
             audioFile = newAudioFile;
-            newAudioFile.Volume = Math.Clamp(Volume, 0f, 2f);
+            newAudioFile.Volume = Math.Clamp(Volume, 0f, 5f);
 
             var newOutputDevice = new WaveOutEvent();
             outputDevice = newOutputDevice;

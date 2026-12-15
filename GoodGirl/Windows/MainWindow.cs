@@ -48,7 +48,7 @@ public class MainWindow : Window, IDisposable
             "%",
             ref volume,
             0f,
-            200f,
+            500f,
             "%.0f%%"))
         {
             plugin.Configuration.Volume =  volume / 100f;
