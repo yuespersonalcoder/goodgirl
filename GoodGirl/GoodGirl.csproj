@@ -3,13 +3,12 @@
   <PropertyGroup>
     <Version>0.0.0.1</Version>
     <!-- Manifest fields (see https://github.com/goatcorp/DalamudPackager/blob/827d88dc/DalamudPackager/DalamudPackager.cs#L420) -->
-    <Author>your name here</Author>
-    <Name>Sample Plugin</Name>
-    <Punchline>A short one-liner that shows up in /xlplugins.</Punchline>
-    <Description>A brief overview of what your plugin does, highlighting its key features.
-This is shown when the user expands the plugin entry in /xlplugins.</Description>
+    <Author>Daddy</Author>
+    <Name>Good Girl</Name>
+    <Punchline>Good girl status monitoring.</Punchline>
+    <Description>Daddy is going to monitor your good girl status and reward you every minute you maintain it.</Description>
     <RepoUrl>https://github.com/goatcorp/SamplePlugin</RepoUrl>
-    <Tags>sample;plugin;goats</Tags>
+    <Tags>good;girl</Tags>
   </PropertyGroup>
 
   <ItemGroup>
