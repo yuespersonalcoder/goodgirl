@@ -3,7 +3,7 @@
     "Author": "Daddy",
     "Name": "Good Girl",
     "InternalName": "GoodGirl",
-    "AssemblyVersion": "1.0.0.0",
+    "AssemblyVersion": "1.0.1.0",
     "Description": "Daddy is going to monitor your good girl status and reward you while you maintain it.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/yuespersonalcoder/goodgirl",
@@ -20,8 +20,8 @@
     "AcceptsFeedback": true,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/yuespersonalcoder/goodgirl/releases/download/v1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/yuespersonalcoder/goodgirl/releases/download/v1.0/latest.zip",
-    "LastUpdate": "1797292800"
+    "DownloadLinkInstall": "https://github.com/yuespersonalcoder/goodgirl/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/yuespersonalcoder/goodgirl/releases/latest/download/latest.zip",
+    "LastUpdate": "1797314738"
   }
 ]
