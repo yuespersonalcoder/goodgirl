@@ -10,7 +10,7 @@ public class Configuration : IPluginConfiguration
 
     public float Volume { get; set; } = 1.0f;
 
-    public int IntervalSeconds { get; set; } = 10;
+    public int IntervalSeconds { get; set; } = 60;
 
     // The below exists just to make saving less cumbersome
     public void Save()
