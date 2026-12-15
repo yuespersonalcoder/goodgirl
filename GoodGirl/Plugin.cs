@@ -201,6 +201,7 @@ public sealed class Plugin : IDalamudPlugin
         if(files.Length == 0)
         {
             Log.Warning($"GG: No WAV files found in {directory}");
+            return;
         }
 
         var availableFiles = new List<string>();
